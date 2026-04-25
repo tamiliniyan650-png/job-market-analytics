@@ -1,0 +1,16 @@
+job_id,job_title,company_name,required_skills,experience_level,min_salary,max_salary,location,industry,applicants,posted_date
+1,Data Scientist,Google,Python;SQL;Machine Learning;TensorFlow;Statistics,Senior,120000,180000,Bangalore,IT,450,2024-01-05
+2,Software Engineer,Amazon,Java;Spring Boot;AWS;Docker;Kubernetes,Mid,90000,140000,Hyderabad,Software Development,320,2024-01-06
+3,Data Analyst,Infosys,Python;SQL;Power BI;Excel;Tableau,Entry,50000,75000,Pune,Data Science,280,2024-01-07
+4,Cloud Engineer,Microsoft,Azure;AWS;Terraform;Linux;Docker,Senior,110000,160000,Bangalore,Cloud Computing,190,2024-01-08
+5,ML Engineer,Meta,Python;PyTorch;Machine Learning;Deep Learning;NLP,Senior,130000,190000,Mumbai,IT,410,2024-01-09
+6,Business Analyst,Wipro,SQL;Excel;Power BI;Communication;Agile,Mid,60000,95000,Chennai,Business Analytics,340,2024-01-10
+7,DevOps Engineer,TCS,Jenkins;Docker;Kubernetes;AWS;Linux,Mid,80000,120000,Pune,Software Development,270,2024-01-11
+8,Data Engineer,Flipkart,Python;Spark;Hadoop;SQL;Kafka,Mid,85000,130000,Bangalore,Data Science,310,2024-01-12
+9,Full Stack Developer,Accenture,React;Node.js;JavaScript;MongoDB;AWS,Mid,75000,115000,Hyderabad,Software Development,380,2024-01-13
+10,AI Researcher,OpenAI,Python;Machine Learning;Deep Learning;NLP;Research,Senior,140000,210000,Remote,IT,560,2024-01-14
+11,Power BI Developer,Deloitte,Power BI;SQL;DAX;Excel;Data Modeling,Mid,65000,100000,Mumbai,Business Analytics,220,2024-01-15
+12,Cloud Architect,IBM,AWS;Azure;GCP;Terraform;Security,Senior,125000,175000,Bangalore,Cloud Computing,170,2024-01-16
+13,Data Scientist,Tata Consultancy,Python;R;Statistics;Machine Learning;SQL,Mid,75000,115000,Chennai,Data Science,295,2024-01-17
+14,Frontend Developer,Swiggy,React;JavaScript;CSS;HTML;TypeScript,Entry,55000,85000,Bangalore,Software Development,430,2024-01-18
+15,Backend Developer,Zomato,Python;Django;PostgreSQL;Redis;AWS,Mid,70000,110000,Gurugram,Software Development,360,2024-01-19
